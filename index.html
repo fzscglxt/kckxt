@@ -2966,7 +2966,7 @@ function productWhType(p) {
   // 按 category 归属目录所属仓（三仓目录天然无重叠）
   const cat = (p.category || '').toString();
   if (cat === '装配成品' || cat === '装配总成件') return 'assembly';
-  if (cat === '自制成品') return 'selfmade';
+  if (cat === '自制成品' || cat === '注塑件-自制') return 'selfmade';
   if (cat === '原材料' || cat === '塑料粒子' || cat === '硅胶') return 'raw';
   if (cat.indexOf('在库·') === 0) return 'ANY'; // 仅在库存货中出现的零件，任意仓可见
   return 'semi';
